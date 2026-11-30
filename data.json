@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-11-29T11:30:30.313Z",
+  "generated_at": "2026-11-30T11:30:27.785Z",
   "latest_date": "2026-11-29",
   "kpis": {
-    "sMes": 70.4,
-    "sQ2": 85.1,
-    "sYear": 85.1,
+    "sMes": 70.6,
+    "sQ2": 85.2,
+    "sYear": 85.2,
     "sPrev": 82.1,
-    "investTotal": 269199,
-    "investMes": 47494,
-    "impMes": 13076956,
+    "investTotal": 269312,
+    "investMes": 48336,
+    "impMes": 13142089,
     "mesLabel": "nov/26",
     "prevLabel": "out/26"
   },
   "plat": {
     "Linkedin": 75.8,
-    "Meta": 64.2
+    "Meta": 64.7
   },
   "monthly": [
     {
       "mes": "abr/26",
-      "total": 66.9,
+      "total": 67.3,
       "Linkedin": 98.8,
-      "Meta": 59.5
+      "Meta": 59.4
     },
     {
       "mes": "mai/26",
@@ -61,9 +61,9 @@
     },
     {
       "mes": "nov/26",
-      "total": 70.4,
+      "total": 70.6,
       "Linkedin": 75.8,
-      "Meta": 64.2
+      "Meta": 64.7
     }
   ],
   "inits": [
@@ -201,16 +201,16 @@
     },
     {
       "nome": "Cases",
-      "score": 98.6,
-      "investimento": 2803,
-      "impressoes": 115693,
-      "engajamento": 32.59,
+      "score": 98.5,
+      "investimento": 2582,
+      "impressoes": 110417,
+      "engajamento": 32.46,
       "plat": "Meta",
       "share": 1,
       "monthly": [
         {
           "mes": "abr/26",
-          "score": 98.6
+          "score": 98.5
         },
         {
           "mes": "mai/26",
@@ -250,7 +250,7 @@
       "impressoes": 573718,
       "engajamento": 9.67,
       "plat": "Meta",
-      "share": 8.7,
+      "share": 8.6,
       "monthly": [
         {
           "mes": "abr/26",
@@ -290,11 +290,11 @@
     {
       "nome": "Winners (Geral)",
       "score": 90.8,
-      "investimento": 118831,
-      "impressoes": 21054227,
-      "engajamento": 29.31,
+      "investimento": 119547,
+      "impressoes": 21105864,
+      "engajamento": 29.11,
       "plat": "Meta",
-      "share": 44.1,
+      "share": 44.4,
       "monthly": [
         {
           "mes": "abr/26",
@@ -326,7 +326,7 @@
         },
         {
           "mes": "nov/26",
-          "score": 66.5
+          "score": 67.2
         }
       ],
       "active": true
@@ -421,16 +421,16 @@
     },
     {
       "nome": "Cases V2",
-      "score": 84.3,
-      "investimento": 1676,
-      "impressoes": 1438867,
-      "engajamento": 8.54,
+      "score": 84.4,
+      "investimento": 1465,
+      "impressoes": 1257691,
+      "engajamento": 8.5,
       "plat": "Meta",
-      "share": 0.6,
+      "share": 0.5,
       "monthly": [
         {
           "mes": "abr/26",
-          "score": 84.3
+          "score": 84.4
         },
         {
           "mes": "mai/26",
@@ -597,16 +597,16 @@
     },
     {
       "nome": "Dados & Analytics",
-      "score": 45.7,
-      "investimento": 1628,
-      "impressoes": 1191183,
-      "engajamento": 0.85,
+      "score": 48,
+      "investimento": 1502,
+      "impressoes": 1098919,
+      "engajamento": 0.86,
       "plat": "Meta",
       "share": 0.6,
       "monthly": [
         {
           "mes": "abr/26",
-          "score": 45.7
+          "score": 48
         },
         {
           "mes": "mai/26",
@@ -641,12 +641,12 @@
     },
     {
       "nome": "_exp_facebook_alcance_brandformance_social_saianafrente2027",
-      "score": 36.6,
-      "investimento": 1720,
-      "impressoes": 184758,
+      "score": 36.1,
+      "investimento": 1845,
+      "impressoes": 198254,
       "engajamento": 0.32,
       "plat": "Meta",
-      "share": 0.6,
+      "share": 0.7,
       "monthly": [
         {
           "mes": "abr/26",
@@ -678,7 +678,7 @@
         },
         {
           "mes": "nov/26",
-          "score": 36.6
+          "score": 36.1
         }
       ],
       "active": true
@@ -774,15 +774,15 @@
     {
       "nome": "NR1",
       "score": 13.1,
-      "investimento": 3445,
-      "impressoes": 2746072,
-      "engajamento": 0.1,
+      "investimento": 3275,
+      "impressoes": 2593360,
+      "engajamento": 0.09,
       "plat": "Meta",
-      "share": 1.3,
+      "share": 1.2,
       "monthly": [
         {
           "mes": "abr/26",
-          "score": 13.1
+          "score": 13
         },
         {
           "mes": "mai/26",
@@ -839,7 +839,7 @@
       "name": "Vídeo · Vídeo · 51s · Guidiaswhatsapp",
       "score": 100,
       "investimento": 43481,
-      "impressoes": 1047431,
+      "impressoes": 1047437,
       "plat": "Meta",
       "video": true,
       "nome": "Winners (Geral)",
@@ -918,8 +918,8 @@
       "code": "620",
       "name": "Vídeo · 17s · Case Decathlon",
       "score": 100,
-      "investimento": 747,
-      "impressoes": 8983,
+      "investimento": 680,
+      "impressoes": 8434,
       "plat": "Meta",
       "video": true,
       "nome": "Cases",
@@ -934,8 +934,8 @@
       "code": "623",
       "name": "Vídeo · 13s · Case M. Dias",
       "score": 100,
-      "investimento": 613,
-      "impressoes": 7421,
+      "investimento": 553,
+      "impressoes": 6838,
       "plat": "Meta",
       "video": true,
       "nome": "Cases",
@@ -950,8 +950,8 @@
       "code": "626",
       "name": "Vídeo · 17s · Case Ypê",
       "score": 100,
-      "investimento": 723,
-      "impressoes": 8034,
+      "investimento": 659,
+      "impressoes": 7498,
       "plat": "Meta",
       "video": true,
       "nome": "Cases",
@@ -1030,11 +1030,11 @@
       "code": "780",
       "name": "Vídeo · Bignumbers · Maisconversaonowhat",
       "score": 99.5,
-      "investimento": 12652,
-      "impressoes": 314294,
-      "plat": "Linkedin",
+      "investimento": 12703,
+      "impressoes": 317460,
+      "plat": "Meta",
       "video": true,
-      "nome": "_ta_linkedin_trafego_brandformance_social_winnerstopo_",
+      "nome": "Winners (Geral)",
       "drive_file": "",
       "drive_file_id": "",
       "ext": "",
@@ -1046,11 +1046,11 @@
       "code": "781",
       "name": "Vídeo · Generico · Jornadacompletanowhat",
       "score": 99.2,
-      "investimento": 8988,
-      "impressoes": 264769,
-      "plat": "Linkedin",
+      "investimento": 8989,
+      "impressoes": 265996,
+      "plat": "Meta",
       "video": true,
-      "nome": "_ta_linkedin_trafego_brandformance_social_winnerstopo_",
+      "nome": "Winners (Geral)",
       "drive_file": "",
       "drive_file_id": "",
       "ext": "",
@@ -1141,12 +1141,12 @@
       "ad": "_790_video_generico_mandaporemailenaopelowhatsapp_v1_",
       "code": "790",
       "name": "Vídeo · Generico · Mandaporemailenaopelo",
-      "score": 97,
-      "investimento": 14762,
-      "impressoes": 1094336,
-      "plat": "Linkedin",
+      "score": 96.9,
+      "investimento": 14877,
+      "impressoes": 1110976,
+      "plat": "Meta",
       "video": true,
-      "nome": "_ta_linkedin_trafego_brandformance_social_winnerstopo_",
+      "nome": "Winners (Geral)",
       "drive_file": "",
       "drive_file_id": "",
       "ext": "",
@@ -1157,9 +1157,9 @@
       "ad": "_767_video_case_brasalmudarpragupy_v1_lplm-02_",
       "code": "767",
       "name": "Vídeo · Case · Brasalmudarpragupy",
-      "score": 96.9,
-      "investimento": 13566,
-      "impressoes": 895680,
+      "score": 96.8,
+      "investimento": 13794,
+      "impressoes": 913258,
       "plat": "Meta",
       "video": true,
       "nome": "Winners (Geral)",
@@ -1202,6 +1202,22 @@
       "active": false
     },
     {
+      "ad": "_844_video_23s_contratenowhats_altovolume_v1_lplm-03_",
+      "code": "844",
+      "name": "Vídeo · 23s · Contratenowhats · Altovolu",
+      "score": 96.6,
+      "investimento": 21,
+      "impressoes": 1175,
+      "plat": "Meta",
+      "video": true,
+      "nome": "Winners (Geral)",
+      "drive_file": "",
+      "drive_file_id": "",
+      "ext": "",
+      "img_url": "",
+      "active": true
+    },
+    {
       "ad": "_TA_619_Carrossel_CaseDecathlon_AntesDepois_v1_",
       "code": "619",
       "name": "Carrossel · Case Decathlon · Antes e Dep",
@@ -1234,30 +1250,14 @@
       "active": false
     },
     {
-      "ad": "_846_estatico_industriaa_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
-      "code": "846",
-      "name": "Estático · Industriaa · Dabfaocarnaval ·",
-      "score": 94.6,
-      "investimento": 14,
-      "impressoes": 1337,
+      "ad": "_855_estatico_restaurantec_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
+      "code": "855",
+      "name": "Estático · Restaurantec · Dabfaocarnaval",
+      "score": 94.3,
+      "investimento": 209,
+      "impressoes": 18535,
       "plat": "Meta",
       "video": false,
-      "nome": "Winners (Geral)",
-      "drive_file": "",
-      "drive_file_id": "",
-      "ext": "",
-      "img_url": "",
-      "active": true
-    },
-    {
-      "ad": "_844_video_23s_contratenowhats_altovolume_v1_lplm-03_",
-      "code": "844",
-      "name": "Vídeo · 23s · Contratenowhats · Altovolu",
-      "score": 94.4,
-      "investimento": 13,
-      "impressoes": 945,
-      "plat": "Meta",
-      "video": true,
       "nome": "Winners (Geral)",
       "drive_file": "",
       "drive_file_id": "",
@@ -1270,8 +1270,8 @@
       "code": "618",
       "name": "Estático · Case Decathlon · Antes e Depo",
       "score": 94.3,
-      "investimento": 203,
-      "impressoes": 20614,
+      "investimento": 194,
+      "impressoes": 19836,
       "plat": "Meta",
       "video": false,
       "nome": "Cases",
@@ -1282,12 +1282,12 @@
       "active": false
     },
     {
-      "ad": "_855_estatico_restaurantec_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
-      "code": "855",
-      "name": "Estático · Restaurantec · Dabfaocarnaval",
-      "score": 94.2,
-      "investimento": 149,
-      "impressoes": 13471,
+      "ad": "_846_estatico_industriaa_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
+      "code": "846",
+      "name": "Estático · Industriaa · Dabfaocarnaval ·",
+      "score": 94.1,
+      "investimento": 15,
+      "impressoes": 1472,
       "plat": "Meta",
       "video": false,
       "nome": "Winners (Geral)",
@@ -1302,8 +1302,8 @@
       "code": "617",
       "name": "Estático · Case Decathlon · BigNumberB",
       "score": 93.9,
-      "investimento": 20,
-      "impressoes": 1559,
+      "investimento": 15,
+      "impressoes": 1243,
       "plat": "Meta",
       "video": false,
       "nome": "Cases",
@@ -1317,9 +1317,9 @@
       "ad": "_TA_622_Estatico_CaseMDias_BigNumber_v1_",
       "code": "622",
       "name": "Estático · Case M. Dias · Big Number",
-      "score": 93.9,
-      "investimento": 166,
-      "impressoes": 15329,
+      "score": 93.8,
+      "investimento": 157,
+      "impressoes": 14905,
       "plat": "Meta",
       "video": false,
       "nome": "Cases",
@@ -1330,12 +1330,28 @@
       "active": false
     },
     {
+      "ad": "_TA_621_Estatico_CaseMDias_Argumento_v1_",
+      "code": "621",
+      "name": "Estático · Case M. Dias · Argumento",
+      "score": 93.6,
+      "investimento": 13,
+      "impressoes": 3688,
+      "plat": "Meta",
+      "video": false,
+      "nome": "Cases",
+      "drive_file": "621.png",
+      "drive_file_id": "1XUItwktxbzIyE1ZHZW8gYRrLfU2EFiQO",
+      "ext": "png",
+      "img_url": "images/621.png",
+      "active": false
+    },
+    {
       "ad": "_856_estatico_varejoc_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
       "code": "856",
       "name": "Estático · Varejoc · Dabfaocarnaval · Co",
-      "score": 93.5,
-      "investimento": 20,
-      "impressoes": 2207,
+      "score": 93.4,
+      "investimento": 21,
+      "impressoes": 2370,
       "plat": "Meta",
       "video": false,
       "nome": "Winners (Geral)",
@@ -1349,41 +1365,9 @@
       "ad": "_845_estatico_hotelariaa_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
       "code": "845",
       "name": "Estático · Hotelariaa · Dabfaocarnaval ·",
-      "score": 93.4,
-      "investimento": 25,
-      "impressoes": 2804,
-      "plat": "Meta",
-      "video": false,
-      "nome": "Winners (Geral)",
-      "drive_file": "",
-      "drive_file_id": "",
-      "ext": "",
-      "img_url": "",
-      "active": true
-    },
-    {
-      "ad": "_TA_621_Estatico_CaseMDias_Argumento_v1_",
-      "code": "621",
-      "name": "Estático · Case M. Dias · Argumento",
-      "score": 93.4,
-      "investimento": 13,
-      "impressoes": 3691,
-      "plat": "Meta",
-      "video": false,
-      "nome": "Cases",
-      "drive_file": "621.png",
-      "drive_file_id": "1XUItwktxbzIyE1ZHZW8gYRrLfU2EFiQO",
-      "ext": "png",
-      "img_url": "images/621.png",
-      "active": false
-    },
-    {
-      "ad": "_851_estatico_restauranteb_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
-      "code": "851",
-      "name": "Estático · Restauranteb · Dabfaocarnaval",
-      "score": 93.2,
-      "investimento": 11,
-      "impressoes": 1296,
+      "score": 93.3,
+      "investimento": 29,
+      "impressoes": 3153,
       "plat": "Meta",
       "video": false,
       "nome": "Winners (Geral)",
@@ -1397,9 +1381,9 @@
       "ad": "_TA_624_Estatico_CaseYpe_Argumento_v1_",
       "code": "624",
       "name": "Estático · Case Ypê · Argumento",
-      "score": 92.5,
-      "investimento": 40,
-      "impressoes": 5946,
+      "score": 92.4,
+      "investimento": 37,
+      "impressoes": 5040,
       "plat": "Meta",
       "video": false,
       "nome": "Cases",
@@ -1424,6 +1408,22 @@
       "ext": "",
       "img_url": "",
       "active": false
+    },
+    {
+      "ad": "_851_estatico_restauranteb_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
+      "code": "851",
+      "name": "Estático · Restauranteb · Dabfaocarnaval",
+      "score": 92.1,
+      "investimento": 12,
+      "impressoes": 1332,
+      "plat": "Meta",
+      "video": false,
+      "nome": "Winners (Geral)",
+      "drive_file": "",
+      "drive_file_id": "",
+      "ext": "",
+      "img_url": "",
+      "active": true
     },
     {
       "ad": "_734_estatico_roitelecom_semtreinamentoeficaz_v1_lplm-05_",
