@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-30T11:36:47.510Z",
+  "generated_at": "2026-12-01T11:28:06.700Z",
   "kpis": {
-    "sMes": 70.6,
-    "sQ2": 83.9,
+    "sMes": 78.6,
+    "sQ2": 83.8,
     "sYear": 75.4,
-    "sPrev": 82.1,
-    "investTotal": 413346,
-    "investMes": 48336,
-    "impMes": 13142089,
-    "mesLabel": "nov/26",
-    "prevLabel": "out/26"
+    "sPrev": 70.7,
+    "investTotal": 415663,
+    "investMes": 574,
+    "impMes": 19573,
+    "mesLabel": "dez/26",
+    "prevLabel": "nov/26"
   },
   "plat": {
-    "Linkedin": 75.8,
-    "Meta": 64.7
+    "Linkedin": 78.6,
+    "Meta": 0
   },
   "monthly": [
     {
@@ -78,9 +78,15 @@
     },
     {
       "mes": "nov/26",
-      "total": 70.6,
-      "Linkedin": 75.8,
-      "Meta": 64.7
+      "total": 70.7,
+      "Linkedin": 75.7,
+      "Meta": 65.3
+    },
+    {
+      "mes": "dez/26",
+      "total": 78.6,
+      "Linkedin": 78.6,
+      "Meta": null
     }
   ],
   "inits": [
@@ -91,7 +97,7 @@
       "impressoes": 64147,
       "engajamento": 10.8,
       "plat": "Linkedin",
-      "share": 1.7,
+      "share": 1.6,
       "monthly": [
         {
           "mes": "jan/26",
@@ -135,6 +141,10 @@
         },
         {
           "mes": "nov/26",
+          "score": null
+        },
+        {
+          "mes": "dez/26",
           "score": null
         }
       ]
@@ -191,17 +201,21 @@
         {
           "mes": "nov/26",
           "score": null
+        },
+        {
+          "mes": "dez/26",
+          "score": null
         }
       ]
     },
     {
       "nome": "_ta_linkedin_trafego_brandformance_social_winnerstopo_",
       "score": 99.2,
-      "investimento": 35890,
-      "impressoes": 422198,
-      "engajamento": 6.51,
+      "investimento": 36546,
+      "impressoes": 426795,
+      "engajamento": 6.47,
       "plat": "Linkedin",
-      "share": 8.7,
+      "share": 8.8,
       "monthly": [
         {
           "mes": "jan/26",
@@ -246,6 +260,10 @@
         {
           "mes": "nov/26",
           "score": 98.5
+        },
+        {
+          "mes": "dez/26",
+          "score": 98.4
         }
       ]
     },
@@ -300,6 +318,10 @@
         },
         {
           "mes": "nov/26",
+          "score": null
+        },
+        {
+          "mes": "dez/26",
           "score": null
         }
       ]
@@ -356,17 +378,21 @@
         {
           "mes": "nov/26",
           "score": null
+        },
+        {
+          "mes": "dez/26",
+          "score": null
         }
       ]
     },
     {
       "nome": "Winners (Geral)",
       "score": 90.8,
-      "investimento": 119547,
-      "impressoes": 21105864,
-      "engajamento": 29.11,
+      "investimento": 120379,
+      "impressoes": 21170168,
+      "engajamento": 28.99,
       "plat": "Meta",
-      "share": 28.9,
+      "share": 29,
       "monthly": [
         {
           "mes": "jan/26",
@@ -410,7 +436,11 @@
         },
         {
           "mes": "nov/26",
-          "score": 67.2
+          "score": 67.9
+        },
+        {
+          "mes": "dez/26",
+          "score": null
         }
       ]
     },
@@ -465,6 +495,10 @@
         },
         {
           "mes": "nov/26",
+          "score": null
+        },
+        {
+          "mes": "dez/26",
           "score": null
         }
       ]
@@ -521,6 +555,10 @@
         {
           "mes": "nov/26",
           "score": null
+        },
+        {
+          "mes": "dez/26",
+          "score": null
         }
       ]
     },
@@ -531,7 +569,7 @@
       "impressoes": 572626,
       "engajamento": 17.28,
       "plat": "Meta",
-      "share": 4.3,
+      "share": 4.2,
       "monthly": [
         {
           "mes": "jan/26",
@@ -575,6 +613,10 @@
         },
         {
           "mes": "nov/26",
+          "score": null
+        },
+        {
+          "mes": "dez/26",
           "score": null
         }
       ]
@@ -631,6 +673,10 @@
         {
           "mes": "nov/26",
           "score": null
+        },
+        {
+          "mes": "dez/26",
+          "score": null
         }
       ]
     },
@@ -686,17 +732,21 @@
         {
           "mes": "nov/26",
           "score": null
+        },
+        {
+          "mes": "dez/26",
+          "score": null
         }
       ]
     },
     {
       "nome": "_exp_linkedin_videoview_brandformance_social_clientes_",
       "score": 82.4,
-      "investimento": 13115,
-      "impressoes": 333652,
+      "investimento": 13536,
+      "impressoes": 344401,
       "engajamento": 0.12,
       "plat": "Linkedin",
-      "share": 3.2,
+      "share": 3.3,
       "monthly": [
         {
           "mes": "jan/26",
@@ -741,6 +791,10 @@
         {
           "mes": "nov/26",
           "score": 82.2
+        },
+        {
+          "mes": "dez/26",
+          "score": 82.8
         }
       ]
     },
@@ -795,6 +849,10 @@
         },
         {
           "mes": "nov/26",
+          "score": null
+        },
+        {
+          "mes": "dez/26",
           "score": null
         }
       ]
@@ -851,6 +909,10 @@
         {
           "mes": "nov/26",
           "score": null
+        },
+        {
+          "mes": "dez/26",
+          "score": null
         }
       ]
     },
@@ -861,7 +923,7 @@
       "impressoes": 14777632,
       "engajamento": 1.37,
       "plat": "Meta",
-      "share": 8.7,
+      "share": 8.6,
       "monthly": [
         {
           "mes": "jan/26",
@@ -905,6 +967,10 @@
         },
         {
           "mes": "nov/26",
+          "score": null
+        },
+        {
+          "mes": "dez/26",
           "score": null
         }
       ]
@@ -961,17 +1027,21 @@
         {
           "mes": "nov/26",
           "score": null
+        },
+        {
+          "mes": "dez/26",
+          "score": null
         }
       ]
     },
     {
       "nome": "_exp_facebook_alcance_brandformance_social_saianafrente2027",
-      "score": 36.1,
-      "investimento": 1845,
-      "impressoes": 198254,
-      "engajamento": 0.32,
+      "score": 35.9,
+      "investimento": 1974,
+      "impressoes": 210400,
+      "engajamento": 0.31,
       "plat": "Meta",
-      "share": 0.4,
+      "share": 0.5,
       "monthly": [
         {
           "mes": "jan/26",
@@ -1015,15 +1085,19 @@
         },
         {
           "mes": "nov/26",
-          "score": 36.1
+          "score": 35.9
+        },
+        {
+          "mes": "dez/26",
+          "score": null
         }
       ]
     },
     {
       "nome": "_exp_linkedin_alcance_brandformance_social_clientes_",
-      "score": 34.4,
-      "investimento": 21809,
-      "impressoes": 886197,
+      "score": 34,
+      "investimento": 22089,
+      "impressoes": 919177,
       "engajamento": 0.17,
       "plat": "Linkedin",
       "share": 5.3,
@@ -1070,7 +1144,11 @@
         },
         {
           "mes": "nov/26",
-          "score": 19
+          "score": 18.6
+        },
+        {
+          "mes": "dez/26",
+          "score": 6.7
         }
       ]
     },
@@ -1126,6 +1204,10 @@
         {
           "mes": "nov/26",
           "score": null
+        },
+        {
+          "mes": "dez/26",
+          "score": null
         }
       ]
     },
@@ -1136,7 +1218,7 @@
       "impressoes": 4110873,
       "engajamento": 0.16,
       "plat": "Meta",
-      "share": 3.1,
+      "share": 3,
       "monthly": [
         {
           "mes": "jan/26",
@@ -1180,6 +1262,10 @@
         },
         {
           "mes": "nov/26",
+          "score": null
+        },
+        {
+          "mes": "dez/26",
           "score": null
         }
       ]
@@ -1236,6 +1322,10 @@
         {
           "mes": "nov/26",
           "score": null
+        },
+        {
+          "mes": "dez/26",
+          "score": null
         }
       ]
     },
@@ -1291,31 +1381,21 @@
         {
           "mes": "nov/26",
           "score": null
+        },
+        {
+          "mes": "dez/26",
+          "score": null
         }
       ]
     }
   ],
   "creatives": [
     {
-      "ad": "_858_video_30s_segurancadedados_lgpdnorh_comlettering_v2_lplm-03_",
-      "code": "858",
-      "score": 100,
-      "investimento": 122,
-      "impressoes": 633,
-      "plat": "Linkedin",
-      "video": true,
-      "nome": "_ta_linkedin_trafego_brandformance_social_winnerstopo_",
-      "obj": "Engajamento",
-      "drive_file": "",
-      "drive_file_id": "",
-      "ext": ""
-    },
-    {
       "ad": "_745_video_video_51s_guidiaswhatsapp_v1_",
       "code": "745",
       "score": 100,
       "investimento": 43481,
-      "impressoes": 1047437,
+      "impressoes": 1047477,
       "plat": "Meta",
       "video": true,
       "nome": "Winners (Geral)",
@@ -1395,6 +1475,20 @@
       "ext": "png"
     },
     {
+      "ad": "_858_video_30s_segurancadedados_lgpdnorh_comlettering_v2_lplm-03_",
+      "code": "858",
+      "score": 99.8,
+      "investimento": 138,
+      "impressoes": 887,
+      "plat": "Linkedin",
+      "video": true,
+      "nome": "_ta_linkedin_trafego_brandformance_social_winnerstopo_",
+      "obj": "Engajamento",
+      "drive_file": "",
+      "drive_file_id": "",
+      "ext": ""
+    },
+    {
       "ad": "_766_video_case_brasal_nossoprocessoseletivo_v1_lplm-02_",
       "code": "766",
       "score": 99.8,
@@ -1412,8 +1506,8 @@
       "ad": "_843_video_38s_candidatonowhats_refreshgui_v1_lplm-03_",
       "code": "843",
       "score": 99.7,
-      "investimento": 967,
-      "impressoes": 7475,
+      "investimento": 1031,
+      "impressoes": 7990,
       "plat": "Linkedin",
       "video": true,
       "nome": "_ta_linkedin_trafego_brandformance_social_winnerstopo_",
@@ -1439,12 +1533,12 @@
     {
       "ad": "_780_video_bignumbers_maisconversaonowhatsapp_v1_lplm-02_",
       "code": "780",
-      "score": 99.5,
-      "investimento": 12703,
-      "impressoes": 317460,
-      "plat": "Meta",
+      "score": 99.4,
+      "investimento": 12806,
+      "impressoes": 322921,
+      "plat": "Linkedin",
       "video": true,
-      "nome": "Winners (Geral)",
+      "nome": "_ta_linkedin_trafego_brandformance_social_winnerstopo_",
       "obj": "Engajamento",
       "drive_file": "",
       "drive_file_id": "",
@@ -1468,11 +1562,11 @@
       "ad": "_781_video_generico_jornadacompletanowhatsapp_v1_lplm-02_",
       "code": "781",
       "score": 99.2,
-      "investimento": 8989,
-      "impressoes": 265996,
-      "plat": "Meta",
+      "investimento": 9072,
+      "impressoes": 268510,
+      "plat": "Linkedin",
       "video": true,
-      "nome": "Winners (Geral)",
+      "nome": "_ta_linkedin_trafego_brandformance_social_winnerstopo_",
       "obj": "Engajamento",
       "drive_file": "",
       "drive_file_id": "",
@@ -1549,25 +1643,11 @@
       "ext": "mp4"
     },
     {
-      "ad": "_857_video_30s_segurancadedados_lgpdnorh_semlettering_v1_lplm-03_",
-      "code": "857",
-      "score": 97.7,
-      "investimento": 162,
-      "impressoes": 704,
-      "plat": "Linkedin",
-      "video": true,
-      "nome": "_ta_linkedin_trafego_brandformance_social_winnerstopo_",
-      "obj": "Engajamento",
-      "drive_file": "",
-      "drive_file_id": "",
-      "ext": ""
-    },
-    {
-      "ad": "_790_video_generico_mandaporemailenaopelowhatsapp_v1_",
-      "code": "790",
-      "score": 96.9,
-      "investimento": 14877,
-      "impressoes": 1110976,
+      "ad": "_844_video_23s_contratenowhats_altovolume_v1_lplm-03_",
+      "code": "844",
+      "score": 97.3,
+      "investimento": 30,
+      "impressoes": 1515,
       "plat": "Meta",
       "video": true,
       "nome": "Winners (Geral)",
@@ -1577,11 +1657,25 @@
       "ext": ""
     },
     {
+      "ad": "_790_video_generico_mandaporemailenaopelowhatsapp_v1_",
+      "code": "790",
+      "score": 96.9,
+      "investimento": 15289,
+      "impressoes": 1129080,
+      "plat": "Linkedin",
+      "video": true,
+      "nome": "_ta_linkedin_trafego_brandformance_social_winnerstopo_",
+      "obj": "Engajamento",
+      "drive_file": "",
+      "drive_file_id": "",
+      "ext": ""
+    },
+    {
       "ad": "_767_video_case_brasalmudarpragupy_v1_lplm-02_",
       "code": "767",
-      "score": 96.8,
-      "investimento": 13794,
-      "impressoes": 913258,
+      "score": 96.7,
+      "investimento": 14060,
+      "impressoes": 935005,
       "plat": "Meta",
       "video": true,
       "nome": "Winners (Geral)",
@@ -1633,20 +1727,6 @@
       "ext": ""
     },
     {
-      "ad": "_844_video_23s_contratenowhats_altovolume_v1_lplm-03_",
-      "code": "844",
-      "score": 96.6,
-      "investimento": 21,
-      "impressoes": 1175,
-      "plat": "Meta",
-      "video": true,
-      "nome": "Winners (Geral)",
-      "obj": "Engajamento",
-      "drive_file": "",
-      "drive_file_id": "",
-      "ext": ""
-    },
-    {
       "ad": "_GUPY_472_Video_12s_CampanhaB2B_Depoimento_Cruzeiro_v1_",
       "code": "472",
       "score": 96.6,
@@ -1659,6 +1739,20 @@
       "drive_file": "472.mp4",
       "drive_file_id": "1_x8ymMYKXQsdBTKfqH4jSEPRGBFzdSzL",
       "ext": "mp4"
+    },
+    {
+      "ad": "_857_video_30s_segurancadedados_lgpdnorh_semlettering_v1_lplm-03_",
+      "code": "857",
+      "score": 96.4,
+      "investimento": 170,
+      "impressoes": 897,
+      "plat": "Linkedin",
+      "video": true,
+      "nome": "_ta_linkedin_trafego_brandformance_social_winnerstopo_",
+      "obj": "Engajamento",
+      "drive_file": "",
+      "drive_file_id": "",
+      "ext": ""
     },
     {
       "ad": "_728_estatico_roivarejo_treinamentodeficiente_v1_lplm-05_",
@@ -1692,8 +1786,8 @@
       "ad": "_855_estatico_restaurantec_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
       "code": "855",
       "score": 94.3,
-      "investimento": 209,
-      "impressoes": 18535,
+      "investimento": 294,
+      "impressoes": 27310,
       "plat": "Meta",
       "video": false,
       "nome": "Winners (Geral)",
@@ -1717,11 +1811,11 @@
       "ext": "mp4"
     },
     {
-      "ad": "_846_estatico_industriaa_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
-      "code": "846",
-      "score": 94.1,
-      "investimento": 15,
-      "impressoes": 1472,
+      "ad": "_845_estatico_hotelariaa_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
+      "code": "845",
+      "score": 93.6,
+      "investimento": 37,
+      "impressoes": 4115,
       "plat": "Meta",
       "video": false,
       "nome": "Winners (Geral)",
@@ -1733,9 +1827,9 @@
     {
       "ad": "_856_estatico_varejoc_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
       "code": "856",
-      "score": 93.4,
-      "investimento": 21,
-      "impressoes": 2370,
+      "score": 93.1,
+      "investimento": 23,
+      "impressoes": 2674,
       "plat": "Meta",
       "video": false,
       "nome": "Winners (Geral)",
@@ -1745,25 +1839,11 @@
       "ext": ""
     },
     {
-      "ad": "_845_estatico_hotelariaa_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
-      "code": "845",
-      "score": 93.3,
-      "investimento": 29,
-      "impressoes": 3153,
-      "plat": "Meta",
-      "video": false,
-      "nome": "Winners (Geral)",
-      "obj": "Engajamento",
-      "drive_file": "",
-      "drive_file_id": "",
-      "ext": ""
-    },
-    {
-      "ad": "_851_estatico_restauranteb_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
-      "code": "851",
-      "score": 92.1,
-      "investimento": 12,
-      "impressoes": 1332,
+      "ad": "_846_estatico_industriaa_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
+      "code": "846",
+      "score": 92.8,
+      "investimento": 16,
+      "impressoes": 1730,
       "plat": "Meta",
       "video": false,
       "nome": "Winners (Geral)",
@@ -1829,11 +1909,11 @@
       "ext": "mp4"
     },
     {
-      "ad": "_854_estatico_industriac_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
-      "code": "854",
+      "ad": "_851_estatico_restauranteb_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
+      "code": "851",
       "score": 91.1,
-      "investimento": 32,
-      "impressoes": 4726,
+      "investimento": 12,
+      "impressoes": 1414,
       "plat": "Meta",
       "video": false,
       "nome": "Winners (Geral)",
@@ -1855,6 +1935,20 @@
       "drive_file": "622.png",
       "drive_file_id": "1S6YycvelH_678O4RNQEeXKlwbm7BXj8A",
       "ext": "png"
+    },
+    {
+      "ad": "_854_estatico_industriac_dabfaocarnaval_contratepelowhats_altovolume_v1_lplm-03_",
+      "code": "854",
+      "score": 90.6,
+      "investimento": 34,
+      "impressoes": 5176,
+      "plat": "Meta",
+      "video": false,
+      "nome": "Winners (Geral)",
+      "obj": "Engajamento",
+      "drive_file": "",
+      "drive_file_id": "",
+      "ext": ""
     }
   ],
   "months": [
@@ -1868,6 +1962,7 @@
     "ago/26",
     "set/26",
     "out/26",
-    "nov/26"
+    "nov/26",
+    "dez/26"
   ]
 }
